@@ -1,0 +1,11 @@
+# Game logs and local test output
+*.log
+UE4SS*.log
+
+# Local backups and release archives
+*.bak
+*.zip
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
